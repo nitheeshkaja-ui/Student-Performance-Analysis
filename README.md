@@ -3,7 +3,7 @@
 ## Project Overview
 This project analyzes student academic performance using Python. It explores marks, attendance, and department-wise performance through data analysis and visualization.
 ## Dashboard Preview
-![Student Performance Dashboard](dashboard.png)
+![Student Performance Dashboard](dashboard.png.jpeg)
 
 ## Technologies Used
 - Python
